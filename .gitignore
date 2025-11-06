@@ -1,0 +1,5 @@
+.env
+.venv
+papers/
+downloaded_pdfs/
+research_ideation_results.json/
